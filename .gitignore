@@ -1,0 +1,9 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.sqlite*
+data/
+private/
+browser-profile/
+storage-state*.json
